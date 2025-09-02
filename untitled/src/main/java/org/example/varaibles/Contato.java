@@ -2,9 +2,7 @@ package org.example.varaibles;
 
 import org.example.types.IContatos;
 
-import java.io.Serializable;
-
-public class Contatos implements IContatos{
+public class Contato implements IContatos{
     private int id;
     private String nome;
     private String email;

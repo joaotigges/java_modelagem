@@ -2,7 +2,7 @@ package org.example.varaibles;
 
 import org.example.types.IEnderecos;
 
-public class Enderecos implements IEnderecos{
+public class Endereco implements IEnderecos{
     private int id;
     private String rua;
     private String bairro;

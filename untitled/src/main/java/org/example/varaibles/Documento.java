@@ -2,7 +2,7 @@ package org.example.varaibles;
 
 import org.example.types.IDocumentos;
 
-public class Documentos implements IDocumentos{
+public class Documento implements IDocumentos{
     private int id;
     private String titulo;
     private String descricao;

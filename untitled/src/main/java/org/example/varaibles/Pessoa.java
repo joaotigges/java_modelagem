@@ -8,14 +8,18 @@ public class Pessoa implements IPessoa{
     private int id;
     private int idade;
     private String nome;
-    private String[] enderecos;
-    private String [] Contatos;
-    private String [] Documentos;
+    private Endereco[] enderecos;
+    private Contato[] contatos;
+    private Documento[] documentos;
+
+    public int getId() {
+        return id;
+    }
 
     public int getIdade() {
         return idade;
     }
-    public void setId(int id) {}
+
     public void setIdade(int idade) {
         this.idade = idade;
     }
@@ -28,34 +32,17 @@ public class Pessoa implements IPessoa{
         this.nome = nome;
     }
 
-    public String[] getEnderecos() {
+    public Endereco[] getEnderecos() {
         return enderecos;
     }
 
-    public void setEnderecos(String[] enderecos) {
-        this.enderecos = enderecos;
+
+    public Contato[] getContatos() {
+        return contatos;
     }
 
-    public String[] getContatos() {
-        return Contatos;
+    public Documento[] getDocumentos() {
+        return documentos;
     }
-
-    public void setContatos(String[] contatos) {
-        Contatos = contatos;
-    }
-
-    public String[] getDocumentos() {
-        return Documentos;
-    }
-
-    public void setDocumentos(String[] documentos) {
-        Documentos = documentos;
-    }
-
-    public int getId() {
-        return id;
-    }
-
-
 }
 

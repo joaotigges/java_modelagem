@@ -1,8 +1,11 @@
 package org.example.types;
 
+import org.example.varaibles.Contato;
+import org.example.varaibles.Documento;
+import org.example.varaibles.Endereco;
+
 public interface IPessoa {
     int getId();
-    void setId(int id);
 
     int getIdade();
     void setIdade(int idade);
@@ -10,12 +13,9 @@ public interface IPessoa {
     String getNome();
     void setNome(String nome);
 
-    String[] getEnderecos();
-    void setEnderecos(String[] enderecos);
+    Endereco[] getEnderecos();
 
-    String[] getContatos();
-    void setContatos(String[] contatos);
+    Contato[] getContatos();
 
-    String[] getDocumentos();
-    void setDocumentos(String[] documentos);
+    Documento[] getDocumentos();
 }
